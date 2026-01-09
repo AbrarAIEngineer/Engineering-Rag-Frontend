@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineering RAG - Document Q&A</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 Engineering RAG</h1>
+            <p>Ask questions about your engineering documents</p>
+        </header>
+
+        <div class="chat-container">
+            <div id="messages" class="messages"></div>
+            
+            <div class="input-container">
+                <textarea 
+                    id="question-input" 
+                    placeholder="Ask a question about your documents..."
+                    rows="2"
+                ></textarea>
+                <button id="ask-button" onclick="askQuestion()">
+                    <span id="button-text">Ask</span>
+                    <span id="loading-spinner" class="spinner hidden"></span>
+                </button>
+            </div>
+        </div>
+
+        <div id="error-message" class="error-message hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
